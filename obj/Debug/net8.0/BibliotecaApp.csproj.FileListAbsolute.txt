@@ -1,0 +1,45 @@
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.exe
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.deps.json
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.runtimeconfig.json
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.dll
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.pdb
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.AssemblyInfoInputs.cache
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.AssemblyInfo.cs
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.csproj.CoreCompileInputs.cache
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.sourcelink.json
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.dll
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\refint\BibliotecaApp.dll
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.pdb
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.genruntimeconfig.cache
+C:\Mazzi\IFTS\DSOO-TP1-EQ6\BibliotecaApp\obj\Debug\net8.0\ref\BibliotecaApp.dll
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.exe
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.deps.json
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.runtimeconfig.json
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.dll
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.pdb
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.AssemblyInfoInputs.cache
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.AssemblyInfo.cs
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.csproj.CoreCompileInputs.cache
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.sourcelink.json
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.dll
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\refint\BibliotecaApp.dll
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.pdb
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.genruntimeconfig.cache
+E:\FRANCIS\FRAN FACU\TECNICATURA PROGRAMACION\2025\DSOO\DSOO-TP1-G5\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\ref\BibliotecaApp.dll
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.exe
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.deps.json
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.runtimeconfig.json
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.dll
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\bin\Debug\net8.0\BibliotecaApp.pdb
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.AssemblyInfoInputs.cache
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.AssemblyInfo.cs
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.csproj.CoreCompileInputs.cache
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.sourcelink.json
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.dll
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\refint\BibliotecaApp.dll
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.pdb
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\BibliotecaApp.genruntimeconfig.cache
+C:\Users\theom\OneDrive\Desktop\ITFS19\DSOO\2025\DSOO-TP1-G5\BibliotecaApp\obj\Debug\net8.0\ref\BibliotecaApp.dll
